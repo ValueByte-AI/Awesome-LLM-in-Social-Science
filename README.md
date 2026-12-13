@@ -218,6 +218,7 @@ Welcome to contribute and discuss!
 
 ###  3.6. <a name='Ability'></a>🧠 Ability 
 - **Large language models surpass human experts in predicting neuroscience results**, Nature Human Behaviour, 2025.02, [[paper]](https://www.nature.com/articles/s41562-024-02046-9).
+- **The Asymmetric Burden of Proof: LLMs Show a Null-Result Asymmetry in a Matched-Vignette Benchmark**, Zenodo working paper, 2026.03, [[paper]](https://doi.org/10.5281/zenodo.18867694).
 - **Quantifying large language model usage in scientific papers**, Nature Human Behaviour, 2025, [[paper]](https://www.nature.com/articles/s41562-025-02273-8).
 - **Large language models without grounding recover non-sensorimotor but not sensorimotor features of human concepts**, Nature Human Behaviour, 2025, [[paper]](https://www.nature.com/articles/s41562-025-02203-8).
 - **Visual cognition in multimodal large language models**, Nature Machine Intelligence, 2025.01, [[paper]](https://www.nature.com/articles/s42256-024-00963-y).
