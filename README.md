@@ -306,6 +306,7 @@ Welcome to contribute and discuss!
 - **PALMs: Using Multi Construct-Grounded Rationales for Modeling Population Preferences in LLMs**, 2026.08, [[paper]](https://arxiv.org/abs/2608.01458).
 
 ##  6. <a name='Simulation'></a>🚀 Simulation
+- **Can AI Agents Develop Superstitions? A Rainmaking Experiment in 431 Simulated Villages**, Zenodo preprint, 2027.01, [[paper]](https://doi.org/10.5281/zenodo.25837690), [[dataset]](https://huggingface.co/datasets/jdongbot/rain-machine-villages).
 - **A Framework for Context Enrichment and Selective Robustness in LLM Social Agents**, arXiv, 2026.11, [[paper]](https://arxiv.org/abs/2611.06914).
 - **Designing Behavioral Profiles for Language Model Simulation of Out-of-Distribution Human Behavior**, arXiv, 2026.11, [[paper]](https://arxiv.org/abs/2611.00661).
 - **Bayesian Belief Layer for Controllable Opinion Dynamics in LLM Agents**, REALM 2026 (EMNLP Workshop), [[paper]](https://aclanthology.org/2026.realm-1.55/).
